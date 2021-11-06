@@ -1,1 +1,5 @@
-Uzstadīšana
+# Serveris
+
+# Postgresql
+
+# Sqitch
